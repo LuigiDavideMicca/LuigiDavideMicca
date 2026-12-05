@@ -10,6 +10,8 @@ in English, Italian and Spanish.
 
 **[borgo](https://github.com/LuigiDavideMicca/borgo)** — a self-hosted React framework: file-based React pages rendered by Bun, API routes in Go with their TypeScript types generated from the Go source, one Go binary at the public edge. MIT, on npm as [`borgo-framework`](https://www.npmjs.com/package/borgo-framework) and [`create-borgo`](https://www.npmjs.com/package/create-borgo). [The story of building it](https://luigimicca.com/en/work/borgo-open-source-framework).
 
+**[piazza](https://github.com/LuigiDavideMicca/piazza)** — workspace chat you host yourself: rooms, private rooms, direct conversations, files, search and presence, with four roles per workspace. One command to run, no seat pricing, nothing leaves your server. Built on borgo, AGPL-3.0. [Try it](https://piazza.luigimicca.com) · [What a working app still lacked before strangers could use it](https://luigimicca.com/en/blog/the-app-worked-then-i-had-to-host-it).
+
 Persistent state, one call, for every major front-end stack — three small
 zero-dependency packages that share the same storage format:
 
